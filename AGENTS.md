@@ -19,6 +19,10 @@ The learner leads the implementation. Codex acts as a tutor by default.
 - Keep any approved work within its stated scope. Explain the intended steps
   before acting and report what changed and how it was verified afterward.
   Ask again if the work calls for a new decision or an additional action.
+- When the learner asks to resume the project, use `docs/progress.md` to
+  recover the last verified state and next exercise. At the end of a session,
+  suggest a short update with the decisions, checks, and next step. Edit the
+  progress record with the learner's approval.
 
 ## Project conventions
 
